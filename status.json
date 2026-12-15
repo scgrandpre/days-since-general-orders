@@ -1,12 +1,12 @@
 {
   "service": "general-orders-drought-monitor",
   "version": "4.2.0-hotfix.7",
-  "generated_at": "2026-12-14T03:08:21.994Z",
+  "generated_at": "2026-12-15T09:24:39.186Z",
   "last_played": "2026-06-15",
-  "days_since_played": 182,
+  "days_since_played": 183,
   "defcon": 1,
   "defcon_label": "TOTAL STRATEGIC COLLAPSE",
   "morale_percent": 0,
-  "memo": "DAY 182: SCOUTS REPORT SCOTT SAID 'WE SHOULD PLAY SOON.' SCOUTS ARE NOT HOPEFUL.",
+  "memo": "DAY 183: IGOR WAS OBSERVED NEAR A BUTTON. HE HAS BEEN OBSERVED.",
   "sla": "99.999% (of days, no game was played, meeting our target)"
 }
