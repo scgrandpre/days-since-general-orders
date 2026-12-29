@@ -1,12 +1,12 @@
 {
   "service": "general-orders-drought-monitor",
   "version": "4.2.0-hotfix.7",
-  "generated_at": "2026-12-28T21:56:28.814Z",
+  "generated_at": "2026-12-29T19:34:11.171Z",
   "last_played": "2026-06-15",
-  "days_since_played": 196,
+  "days_since_played": 197,
   "defcon": 1,
   "defcon_label": "TOTAL STRATEGIC COLLAPSE",
   "morale_percent": 0,
-  "memo": "DAY 196: THE DICE HAVE NOT BEEN ROLLED. THE DICE DO NOT FORGET.",
+  "memo": "DAY 197: COMMAND REVIEWED THE SITUATION AND SCHEDULED A REVIEW OF THE REVIEW.",
   "sla": "99.999% (of days, no game was played, meeting our target)"
 }
